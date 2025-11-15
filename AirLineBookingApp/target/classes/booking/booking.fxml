@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="520.0" prefWidth="800.0" spacing="8.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.unemployed.booking.BookingController">
+    <children>
+        <AnchorPane prefHeight="380.0" prefWidth="800.0">
+            <children>
+                <VBox fx:id="mainVBox" layoutX="10.0" layoutY="10.0" spacing="10.0" AnchorPane.leftAnchor="10.0" AnchorPane.rightAnchor="10.0" AnchorPane.topAnchor="10.0">
+                    <children>
+
+                        <HBox spacing="8.0">
+                            <children>
+                                <Button fx:id="btnConfirmPassengers" onAction="#onConfirmPassengers" text="Confirm Passengers" />
+                                <Button fx:id="btnSeatSelection" onAction="#onSeatSelection" text="Seat Selection" />
+                                <Button fx:id="btnShowBookings" onAction="#onShowPassengers" text="My Bookings" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="Total Price:" />
+                                <Label fx:id="lblTotalPrice" text="₱0.00" />
+                            </children>
+                        </HBox>
+
+                        <!-- Passenger section -->
+                        <HBox alignment="CENTER_LEFT" spacing="8.0">
+                            <children>
+                                <Label text="Adults" />
+                                <Spinner fx:id="spAdults" prefWidth="80.0" />
+                                <Label text="Children" />
+                                <Spinner fx:id="spChildren" prefWidth="80.0" />
+                                <Label text="Infants" />
+                                <Spinner fx:id="spInfants" prefWidth="80.0" />
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Label text="Class" />
+                                <ComboBox fx:id="cbFareClass" prefWidth="160.0" />
+                            </children>
+                        </HBox>
+
+                        <!-- Summary -->
+                        <Label style="-fx-font-weight: bold;" text="Summary" />
+                        <ScrollPane fitToWidth="true" prefHeight="120.0">
+                            <content>
+                                <VBox fx:id="summaryBox" spacing="4.0">
+                                    <padding>
+                                        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                                    </padding>
+                                </VBox>
+                            </content>
+                        </ScrollPane>
+
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </children>
+</VBox>

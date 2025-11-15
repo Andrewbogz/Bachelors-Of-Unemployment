@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<HBox spacing="25" alignment="CENTER" style="-fx-background-color: white; -fx-padding: 20;"
+      xmlns="http://javafx.com/javafx/24"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.unemployed.bookingdetails.HelloController">
+
+    <!-- Left Section (Flight + Passenger Details) -->
+    <VBox spacing="12" alignment="TOP_LEFT" style="-fx-padding: 10;">
+        <Label text="✈ BOU AIRLINES BOARDING PASS"
+               style="-fx-font-size: 20; -fx-font-weight: bold; -fx-text-fill: #004080;" />
+
+        <GridPane hgap="10" vgap="6">
+            <columnConstraints>
+                <ColumnConstraints halignment="RIGHT" />
+                <ColumnConstraints halignment="LEFT" />
+            </columnConstraints>
+
+            <Label text="Passenger:" GridPane.rowIndex="0" />
+            <Label fx:id="lblPassenger" text="Shawn Doe" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label text="Flight:" GridPane.rowIndex="1" />
+            <Label fx:id="lblFlight" text="2217" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+            <Label text="Gate:" GridPane.rowIndex="2" />
+            <Label fx:id="lblGate" text="2" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+            <Label text="Seat:" GridPane.rowIndex="3" />
+            <Label fx:id="lblSeat" text="12A (Economy)" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+        </GridPane>
+
+        <Button text="Confirm Booking" onAction="#handleConfirm"
+                style="-fx-background-color: #0078D7; -fx-text-fill: white; -fx-font-size: 14;
+                       -fx-padding: 6 20; -fx-background-radius: 4;" />
+
+        <Label text="* Present valid ID at the airport"
+               style="-fx-font-size: 10; -fx-text-fill: #777;" />
+    </VBox>
+
+    <!-- Right Section (Barcode Area) -->
+    <VBox spacing="8" alignment="CENTER" style="-fx-border-color: #d0d0d0; -fx-border-width: 0 0 0 2; -fx-padding: 0 0 0 25;">
+        <Label text="BOARDING PASS" style="-fx-font-size: 16; -fx-font-weight: bold;" />
+        <Label fx:id="lblBarcode"
+               text="▌▌ ▌▌▌ ▌ ▌▌ ▌▌▌▌ ▌ ▌▌▌ ▌▌"
+               style="-fx-font-size: 32; -fx-font-weight: bold; -fx-letter-spacing: 4;" />
+        <Label text="Scan at Gate" style="-fx-font-size: 10; -fx-text-fill: #888;" />
+    </VBox>
+
+</HBox>

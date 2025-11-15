@@ -1,0 +1,76 @@
+/* Overall Layout */
+.root {
+    -fx-font-family: 'Opera Sans', sans-serif;
+    -fx-background-color: #f8f8f8;
+}
+
+/* Header */
+.header {
+    -fx-background-color: #0066cc;
+    -fx-padding: 15;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.title {
+    -fx-text-fill: white;
+    -fx-font-size: 36px;
+    -fx-font-family: 'Merienda';
+    -fx-font-weight: bold;
+    -fx-font-style: italic;
+}
+
+.header-btn {
+    -fx-background-color: white;
+    -fx-text-fill: #0066cc;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-padding: 8 15;
+    -fx-background-radius: 8;
+}
+
+.header-btn:hover {
+    -fx-background-color: #e0e0e0;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #e9f1fb;
+    -fx-padding: 20;
+    -fx-pref-width: 250;
+}
+
+.section-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.search-btn {
+    -fx-background-color: #0066cc;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 8 12;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.search-btn:hover {
+    -fx-background-color: #004d99;
+}
+
+/* Main Results Area */
+.results-area {
+    -fx-padding: 20;
+}
+
+.book-btn {
+    -fx-background-color: #009933;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 15;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+}
+
+.book-btn:hover {
+    -fx-background-color: #007a29;
+}

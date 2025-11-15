@@ -1,0 +1,45 @@
+username,flight,departure,arrival,date,adults,children,infants,class,total,seat
+
+user1,BOU239,Seoul,Seoul,2025-10-29,1,0,0,Economy,5,000.00
+user1,BOU330,New York,New York,2025-10-24,1,1,1,Economy,22,500.00
+user1,BOU330,New York,New York,2025-10-24,1,1,1,Economy,22,500.00
+user1,BOU330,New York,New York,2025-10-24,1,1,1,Economy,22,500.00
+user1,BOU609,Tokyo,Seoul,2025-11-18,2,1,1,Business,107,250.00
+user1,BOU609,Tokyo,Seoul,2025-11-18,2,1,1,Business,107,250.00
+user1,BOU609,Tokyo,Seoul,2025-11-18,2,1,1,Business,107,250.00
+user1,BOU609,Tokyo,Seoul,2025-11-18,2,1,1,Business,107,250.00
+user1,BOU776,Seoul,New York,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU776,Seoul,New York,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU776,Seoul,New York,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU776,Seoul,New York,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU776,Seoul,New York,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU716,Manila,Seoul,2025-11-12,1,1,1,Economy,22,500.00
+user1,BOU716,Manila,Seoul,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU716,Manila,Seoul,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU716,Manila,Seoul,2025-11-12,1,1,1,Business,49,500.00
+user1,BOU716,Manila,Seoul,2025-11-12,1,1,1,Business,49,500.00
+user2,BOU743,Tokyo,Seoul,2025-11-11,1,0,0,Economy,5,000.00
+user1,BOU439,Tokyo,New York,2025-11-18,2,1,1,Economy,48,750.00
+user1,BOU896,Tokyo,Seoul,2025-10-28,1,0,0,Economy,5,000.00,5C
+user1,BOU896,Tokyo,Seoul,2025-10-28,4,0,0,Economy,80,000.00,4B;7B;6B;6D
+user1,BOU896,Tokyo,Seoul,2025-10-28,4,1,2,Economy,143,750.00
+user1,BOU896,Tokyo,Seoul,2025-10-28,4,1,2,Economy,143,750.00,2A;3A;4A;5A
+user1,BOU896,Tokyo,Seoul,2025-10-28,4,1,2,Economy,143,750.00
+user1,BOU353,New York,Seoul,2025-11-06,2,2,2,Economy,90,000.00,
+user1,BOU353,New York,Seoul,2025-11-06,2,2,2,Economy,90,000.00,6A;5A
+user1,BOU353,New York,Seoul,2025-11-06,2,2,2,First Class,270,000.00,
+user1,BOU353,New York,Seoul,2025-11-06,2,2,2,First Class,270,000.00,4D;5D
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,3C
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,5D
+user1,BOU949,Manila,Tokyo,2025-11-21,1,0,0,Economy,5,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,4,0,0,Economy,80,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,2,0,0,Economy,20,000.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,2,1,0,Economy,41,250.00,
+user1,BOU949,Manila,Tokyo,2025-11-21,2,1,0,Economy,41,250.00,4C
+user1,BOU837,Manila,New York,2025-11-21,2,1,0,Economy,41,250.00,6B;6C;6A
+user1,BOU837,Manila,New York,2025-11-21,2,1,0,Economy,41,250.00,
+user1,BOU837,Manila,New York,2025-11-21,2,1,0,Economy,41,250.00,5C
